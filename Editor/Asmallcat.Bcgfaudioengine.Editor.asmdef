@@ -1,0 +1,10 @@
+{
+    "name": "Asmallcat.Bcgfaudioengine.Editor",
+    "references": [
+      "Asmallcat.Bcgfaudioengine"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

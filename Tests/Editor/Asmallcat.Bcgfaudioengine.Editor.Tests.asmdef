@@ -1,0 +1,14 @@
+{
+    "name": "Asmallcat.Bcgfaudioengine.Editor.Tests",
+    "references": [
+        "Asmallcat.Bcgfaudioengine.Editor",
+        "Asmallcat.Bcgfaudioengine"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
